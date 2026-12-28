@@ -1,0 +1,23 @@
+{
+  "createdAt": "2026-10-22T08:28:13.319Z",
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0xa276Dd6168CDa8DD3CcA4a4d60c62386dd082843",
+  "participants": 4,
+  "repeatsPerCondition": 10,
+  "fundPerParticipantEth": "0.012",
+  "participantAddresses": [
+    "0x772122B5448262F2E6fe7Cc3Dc3c2d357468aA20",
+    "0xCb1Fe16be1E571Cd0bace894c7c27fA6E269678e",
+    "0xf25799D42D4Eb63A49974091274d2C0AD671AE3A",
+    "0xd8D3Cc9792f23De5393Bc2fcAECA76cA1b2641eA"
+  ],
+  "posMinStakeEth": "0.0001",
+  "usesScaledPoSStake": true,
+  "interpretation": {
+    "PBFT_OFF": "produceBlocks only; record intentionally left unconfirmed",
+    "PBFT_ON": "produceBlocks followed by the contract's quorum number of castPBFTVote transactions",
+    "throughput": "client-observed finalized/produced record rate under sequential receipt waiting",
+    "warning": "Sepolia's own Ethereum consensus is unchanged; PBFT here is application/contract-level confirmation logic."
+  }
+}
